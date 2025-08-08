@@ -1,0 +1,5 @@
+CLIENTE,GERENTE,CONTAGEM PARA RENOVAÇÃO,Status,ÚLTIMA RENOVAÇÃO
+Empresa A,João,30,Ativa,2025-06-01
+Empresa B,Maria,-10,Inativa,2024-12-15
+Empresa C,Pedro,5,Ativa,2025-01-10
+Empresa D,Ana,-2,Bloqueada,2024-08-01
